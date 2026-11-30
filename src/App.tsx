@@ -26,7 +26,7 @@ class AppErrorBoundary extends React.Component<{ children: React.ReactNode }, { 
 function AppShell({ children }: { children: React.ReactNode }) { return <ProtectedRoute><Layout>{children}</Layout></ProtectedRoute>; }
 export default function App() {
   return <AppErrorBoundary><ToastProvider><AuthProvider><HashRouter><Routes>
-    <Route path="/login" element={<LoginPage />} /><Route path="/qr-checkin" element={<QrCheckinPage} />
+    <Route path="/login" element={<LoginPage />} /><Route path="/qr-checkin" element={<QrCheckinPage />} />
     <Route path="/" element={<AppShell><DashboardPage /></AppShell>} /><Route path="/members" element={<AppShell><MembersPage /></AppShell>} />
     <Route path="/memberships" element={<AppShell><MembershipsPage /></AppShell>} /><Route path="/payments" element={<AppShell><PaymentsPage /></AppShell>} />
     <Route path="/lockers-seats" element={<AppShell><LockersSeatsPage /></AppShell>} /><Route path="/attendance" element={<AppShell><AttendancePage /></AppShell>} />
